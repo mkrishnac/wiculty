@@ -1,0 +1,14 @@
+HI 
+This is krishna
+I am going explain about the telecom
+In telecom How the SIM registration will perform
+There is a MNO, MVNE and MVNO
+MVNE will upload the SIMs into platform
+MVNO will invoke SIM registration API
+In the SIM registration API customer will add ICCID, IMSI, TP, MSISDN, Bill Cycle Day
+the data will in MSP DB
+The SIM Registration will complete
+once the SIM registration is complete
+Subsciber will insert the SIM to device (Mobile), when the subscriebr inserts the SIM into device. The First Location Update will send to MVNE platform and send to MVNO platform,
+Then the will validate and add the TP to the Subscriber and SIM get activated
+
