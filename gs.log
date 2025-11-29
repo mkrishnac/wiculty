@@ -12,3 +12,8 @@ once the SIM registration is complete
 Subsciber will insert the SIM to device (Mobile), when the subscriebr inserts the SIM into device. The First Location Update will send to MVNE platform and send to MVNO platform,
 Then the will validate and add the TP to the Subscriber and SIM get activated
 
+
+
+
+
+There is a MNO, MVNE and MVNO
